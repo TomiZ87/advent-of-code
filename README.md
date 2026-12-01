@@ -22,12 +22,30 @@ This repository is part of a structured learning experience to:
 
 ## 🌟 My Advent of Code
 
-- **Programming Language(s)**: Python
+- **Programming Language(s)**: Python, Haskell (2026)
 - **Favorite Year(s)**: 2024
 - **Favorite Challenge(s)**: [Year - Day X]
 - **The most difficult Challenge(s)**: [Year - Day X]
 
 ## 🏆 Tracking Progress
+
+<details>
+<summary>2026 - 1/12</summary>
+
+- [X] Day 1
+- [ ] Day 2
+- [ ] Day 3
+- [ ] Day 4
+- [ ] Day 5
+- [ ] Day 6
+- [ ] Day 7
+- [ ] Day 8
+- [ ] Day 9
+- [ ] Day 10
+- [ ] Day 11
+- [ ] Day 12
+
+</details>
 
 <details>
 <summary>2025 - 12/12</summary>
